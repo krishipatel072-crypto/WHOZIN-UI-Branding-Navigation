@@ -79,7 +79,6 @@ function Add2Cal({ event }) {
       onClick={handleAddToCalendar}
       aria-label={`Add ${event.title} to calendar`}
     >
-      <span aria-hidden="true">📅</span>
       Add to Calendar
     </button>
   )
